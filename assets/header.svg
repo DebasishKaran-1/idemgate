@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="idemgate: one key, one charge, however many retries">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a12"/>
+      <stop offset="0.55" stop-color="#0c1a2a"/>
+      <stop offset="1" stop-color="#0a1f22"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ef0c4"/>
+      <stop offset="1" stop-color="#6fa8ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.15" r="0.65">
+      <stop offset="0" stop-color="#2fd6a0" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#2fd6a0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.1" fill="#1b2838"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#dots)" opacity="0.8"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <g opacity="0.9">
+    <circle cx="960" cy="150" r="86" fill="none" stroke="#16324a" stroke-width="1.5"/>
+    <g>
+      <circle cx="960" cy="150" r="86" fill="none" stroke="url(#ink)" stroke-width="2.5"
+              stroke-dasharray="34 22" stroke-linecap="round">
+        <animateTransform attributeName="transform" attributeType="XML" type="rotate"
+                          from="0 960 150" to="360 960 150" dur="16s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g fill="none" stroke="#7ef0c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="938" y="146" width="44" height="34" rx="7"/>
+      <path d="M948 146 v-10 a12 12 0 0 1 24 0 v10"/>
+      <circle cx="960" cy="163" r="3.2" fill="#7ef0c4" stroke="none"/>
+      <path d="M960 166 v7" stroke-width="2.6"/>
+    </g>
+    <text x="960" y="252" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="13" letter-spacing="3" fill="#4f6a85">IDEMPOTENCY-KEY</text>
+  </g>
+
+  <text x="72" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="72" font-weight="700" fill="#eaf4ff">idemgate</text>
+  <rect x="74" y="150" width="86" height="3" rx="1.5" fill="url(#ink)"/>
+  <text x="74" y="196" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="25" fill="#93aec6">One key, one charge, however many retries.</text>
+  <text x="74" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="15" fill="#5f7b93">POST /v1/charges   -&gt;   reserve -&gt; execute -&gt; store -&gt; replay</text>
+</svg>

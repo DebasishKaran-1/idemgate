@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img"
+     aria-label="Charges created for one customer intent across four implementations">
+  <rect width="860" height="420" fill="#0b1220"/>
+  <text x="40" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#dce8f5">
+    charges created for one customer intent
+  </text>
+  <text x="40" y="68" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#6f8ba6">
+    one POST, the response lost after the charge, the client retries with the same key
+  </text>
+
+  <!-- grid -->
+  <g stroke="#1b2838" stroke-width="1">
+    <line x1="80" y1="340" x2="820" y2="340"/>
+    <line x1="80" y1="270" x2="820" y2="270"/>
+    <line x1="80" y1="200" x2="820" y2="200"/>
+    <line x1="80" y1="130" x2="820" y2="130"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#4f6a85">
+    <text x="58" y="345" text-anchor="end">0</text>
+    <text x="58" y="275" text-anchor="end">1</text>
+    <text x="58" y="205" text-anchor="end">2</text>
+    <text x="58" y="135" text-anchor="end">3</text>
+  </g>
+
+  <!-- bars: scale 70px per charge -->
+  <g>
+    <rect x="120" y="200" width="110" height="140" rx="6" fill="#e4736a" opacity="0.9"/>
+    <text x="175" y="188" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#f0a49e">2</text>
+    <text x="175" y="366" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#93aec6">no key</text>
+
+    <rect x="290" y="200" width="110" height="140" rx="6" fill="#e4736a" opacity="0.9"/>
+    <text x="345" y="188" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#f0a49e">2</text>
+    <text x="345" y="366" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#93aec6">gate, 5xx released</text>
+
+    <rect x="460" y="270" width="110" height="70" rx="6" fill="#3ecf9a" opacity="0.9"/>
+    <text x="515" y="258" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#8fe8c2">1</text>
+    <text x="515" y="366" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#93aec6">gate, 5xx stored</text>
+
+    <rect x="630" y="270" width="110" height="70" rx="6" fill="#3ecf9a" opacity="0.9"/>
+    <text x="685" y="258" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#8fe8c2">1</text>
+    <text x="685" y="366" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#93aec6">key threaded to the</text>
+    <text x="685" y="382" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#93aec6">processor</text>
+  </g>
+
+  <text x="40" y="406" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5f7b93">
+    red = the customer was charged twice for one intent
+  </text>
+</svg>
